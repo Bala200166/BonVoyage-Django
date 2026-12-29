@@ -41,21 +41,42 @@ Ce projet illustre la mise en pratique de compétences en programmation Python e
 Screenshots and GIFs of the application are available in the `/media` folder.  
 
 ## How to Run
-1. Clone the repository:  
-   ```bash
-   git clone https://github.com/YourUsername/BonVoyage-Django.git
-   cd BonVoyage-Django
-## Install dependencies:
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Bala200166/BonVoyage-Django.git
+cd BonVoyage-Django
+```
+
+### 2. Extract the project
+
+Extract `Bon-Voyage.zip` and navigate to the project directory containing `manage.py`.
+
+### 3. Install dependencies
+
+```bash
 pip install django
+```
 
-## Run database migrations:
+Install any additional dependencies required by the project.
+
+### 4. Run database migrations
+
+```bash
 python manage.py migrate
+```
 
-## Start the development server:
+### 5. Start the development server
+
+```bash
 python manage.py runserver
+```
 
-## Open the application in your browser:
-http://127.0.0.1:8000/
+### 6. Open the application
+
+Visit http://127.0.0.1:8000/ in your browser.
+
 
 ## Notes
 This project was developed as a personal/portfolio project to showcase my skills in Django full-stack development.     
